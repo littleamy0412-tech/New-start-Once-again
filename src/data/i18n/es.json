@@ -1,0 +1,25 @@
+{
+  "header": {
+    "top": {
+      "button": {
+        "login": "Iniciar sesión",
+        "wishlist": "Lista de deseos",
+        "empty": ""
+      },
+      "navigation": {
+        "home": "Inicio",
+        "blog": "Blog",
+        "shop": "Tienda",
+        "contact": "Contacto",
+        "help": "Ayuda"
+      },
+      "search": "Buscar"
+    },
+    "side-pannel": {
+      "login": "Iniciar sesión",
+      "wishlist": "Lista de deseos",
+      "cart": "Carrito",
+      "setting": "Configuración"
+    }
+  }
+}
